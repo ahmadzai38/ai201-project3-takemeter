@@ -103,7 +103,7 @@ Reason: The comment is emotional, but it is mainly making a confident claim abou
 ## Fine-Tuning Approach
 
 I fine-tuned `distilbert-base-uncased` for a 3-class text classification task.
-
+I trained the model in Google Colab using a T4 GPU runtime.
 The labels were:
 
 * `analysis`
@@ -267,7 +267,6 @@ The Groq baseline performed better because it could use the label definitions mo
 ## What Would Improve the Model
 
 To improve the fine-tuned model, I would collect more examples, especially short comments that contain football vocabulary but are not analysis. I would also add more difficult boundary cases to the training set, such as:
-
 * short hot takes about managers
 * emotional comments using tactical words
 * one-stat comments that are not really analysis
@@ -293,6 +292,4 @@ I used AI assistance in the following ways:
 
 ## Demo Video
 
-Demo video link:
-
-TODO: paste demo video link here.
+Demo video link: https://drive.google.com/file/d/1Tjd-o9gPzzzCSVBZ1GZAW2UvbzZ43Rev/view?usp=sharing
